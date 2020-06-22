@@ -203,9 +203,16 @@ Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos fendi por pov
 
 > split eowiki.crp.txt eowiki_ -d -b 40M
 
-Poste vi havos kelkajn dosierojn. **Sufiksigu** ilin per `.txt`. Nun vi havos taŭgajn esperantajn tekstojn **el** kie **komandoj**, klarigitajn en la [gvido](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md) menciita en [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco), enaj de AnySoftKeyboard kodejo **kreos** interpreteblan **vortaron**.
+Poste vi havos kelkajn dosierojn. **Sufiksigu** ilin per `.txt`.
+
+### Kio post ni havas tekstaron, vortliston aŭ ion ajn? ###
+Nun vi havos taŭgajn esperantajn tekstojn kaj/aŭ vortlistojn **el** kie **komandoj**, klarigitajn en la [gvido](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md) menciita en [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco), enaj de AnySoftKeyboard kodejo **kreos** interpreteblan **vortaron**.
+
+Simple sekvu la gvido.
 
 
 ## Kontakto ##
-Aliĝu al nia Telegrama grupo: https://t.me/ASKEsperanto
+* Aliĝu al nia Telegrama grupo: https://t.me/ASKEsperanto
+* Skribu retpoŝte: porrumentzio@riseup.net
+
 
