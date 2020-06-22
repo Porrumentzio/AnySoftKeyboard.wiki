@@ -17,3 +17,9 @@
 | [:isRepeatable](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#isrepeatable) |
 | [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth) |
 
+| Vortlisto - Enhavo |
+| ----- |
+| [Unue](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#unue) |
+| [Tekstaro el Vikipedio](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#tekstaro-el-vikipedio) |
+| [Kio post ni havas tekstaron, vortliston aŭ ion ajn?](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kio-post-ni-havas-tekstaron-vortliston-a%C5%AD-ion-ajn) |
+
