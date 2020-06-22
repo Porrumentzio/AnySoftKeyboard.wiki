@@ -56,10 +56,10 @@ Ni nun klarigos ĉiun detale.
 
 | Klavaro |
 | ------- |
-| [Strukturo](https://github.com/Porrumentzio/LanguagePack/wiki#strukturo) |
-| [:codes](https://github.com/Porrumentzio/LanguagePack/wiki#codes) |
-| [:popupCharacters](https://github.com/Porrumentzio/LanguagePack/wiki#popupcharacters) |
-| [:keyLabel](https://github.com/Porrumentzio/LanguagePack/wiki#keylabel) |
+| [Strukturo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#strukturo) |
+| [:codes](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#codes) |
+| [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) |
+| [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel) |
 
 <br />
 
