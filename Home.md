@@ -61,6 +61,7 @@ Ni nun klarigos ĉiun detale.
 | [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) |
 | [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel) |
 | [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap) |
+| [:isModifier](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#ismodifier) |
 
 
 <br />
