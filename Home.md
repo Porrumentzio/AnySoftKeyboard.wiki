@@ -25,10 +25,12 @@ Tamen, la kialoj pro kiuj ni decidis renovigi la pakaĵon estas diversaj:
 
 Tial ni decidis krei novan pakaĵon kiu plibonigos tiujn aferojn kaj profitos la jam ekzistantajn por havigi **kompletan** kaj **ĝisdatigitan**, **taŭgan** pakaĵon de Esperanto.
 
+<br />
+
 ## Komenco
 Por komenci verki novan lingvan pakaĵon aŭ simple renovigi jam ekzistantan, sekvu [ĉi tiun gvidon](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md), kiu donos ne tre klarigan eksplikadon (kiam ni verkis ĉi tiun Vikion).
 
-
+<br />
 
 ## Klavaro
 La klavaro-aranĝoj estas en `src/main/res/xml/` dosierujo. Tie vi trovos kelkajn dosierojn, sed vi nun nur kontrolu `qwerty.xml`. Tiu estas ŝablono kiu klarigas la kreadon de aranĝoj (kaj en kiu troviĝas la origina angla klavaro).
@@ -63,9 +65,8 @@ Ni nun klarigos ĉiun detale.
 | [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap) |
 | [:isModifier](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#ismodifier) |
 | [:isRepeatable](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#isrepeatable) |
+| [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth) |
 
-
-<br />
 
 ### Strukturo ###
 Ĉi tiuj dosieroj havas konkretan strukturon:
@@ -138,7 +139,7 @@ Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo
 > android:isModifier="true"
 
 ### :isRepeatable ###
-Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo presos ĝian karakteron kiam oni premtenos ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
+Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo presos ĝian karakteron kiam oni premtenos ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
 
 Ĉi tiu parametro estas bulea kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
@@ -146,6 +147,20 @@ Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo
 > android:isRepeatable="true"
 
 **AVERTO!** Ŝanĝi valoron de klavo al `True` malaktivigos ajnan [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) parametron.
+
+
+### :keyWidth ###
+Ĉi tiu parametro estas ĝenerale metita tuj post `<Keyboard ` (vidu [Strukturo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#strukturo)) kaj ĝi difinas la larĝecon de ĉiu klavo de tiu klavaro.
+Oni ankaŭ povas meti ĝin ene de la strukturo `<Key ... >` por difini alian larĝecon precize por tiu klavo.
+
+Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
+
+> :keyWidth="10%p"
+
+Ĉi tiu parametro havas rilaton kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian senplenan spacon.
+
+
+<br />
 
 
 ## Vorlisto ##
