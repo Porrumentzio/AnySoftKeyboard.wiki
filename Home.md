@@ -94,6 +94,7 @@ Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-si
 > android:popupCharacters="§ßśŝš
 
 Tio montrigos tiujn karakterojn kiam oni premtemos klavon. Ili elmontriĝos maldekstre-dekstren (→) komence de la loko de la origina klavo, en la sama ordo en kiu vi verkis ilin en la kodo.
+
 ![Emerĝaj literoj dekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-dekstren-ASK-2.jpg)
 
 **Tamen**, kiam ili ne havos sufiĉan spacon por elmontriĝi en tia ordo (la unua karaktero verkita en la kodo ĝuste super la origina klavo), la karaktero super la origina klavo estos la plej dekstran: la ordo invesiĝos kaj estos dekstre-maldekstren (←). 
