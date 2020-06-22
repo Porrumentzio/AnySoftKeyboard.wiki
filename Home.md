@@ -7,6 +7,7 @@ Tra ĉi tiu Vikio ni montros kiel ni organizis nin mem por krei la Esperantan pa
 | ------- |
 | [Kial ni decidis renovigi la jam ekzistantan Esperanto-pakaĵon?](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kial-ni-decidis-renovigi-la-jam-ekzistantan-esperanto-paka%C4%B5on) |
 | [Kontakto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kontakto) |
+| [Klavaro](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco) |
 | [Klavaro](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#klavaro) |
 
 <br />
@@ -23,6 +24,10 @@ Tamen, la kialoj pro kiuj ni decidis renovigi la pakaĵon estas diversaj:
     * En ĝia aranĝo, en la plej malsupran linion la kreinto enmetis unu pli klavon, kio kreis malkomforton kiam oni uzis la Esperantan klavaron kune kun ali-lingvaj pakaĵoj, ŝanĝante inter ili.
 
 Tial ni decidis krei novan pakaĵon kiu plibonigos tiujn aferojn kaj profitos la jam ekzistantajn por havigi **kompletan** kaj **ĝisdatigitan**, **taŭgan** pakaĵon de Esperanto.
+
+## Komenco
+Por komenci verki novan lingvan pakaĵon aŭ simple renovigi jam ekzistantan, sekvu [ĉi tiun gvidon](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md), kiu donos ne tre klarigan eksplikadon (kiam ni verkis ĉi tiun Vikion).
+
 
 
 ## Klavaro
