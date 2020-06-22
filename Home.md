@@ -6,10 +6,10 @@ Tra ĉi tiu Vikio ni montros kiel ni organizis nin mem por krei la Esperantan pa
 | Enhavo |
 | ------- |
 | [Kial ni decidis renovigi la jam ekzistantan Esperanto-pakaĵon?](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kial-ni-decidis-renovigi-la-jam-ekzistantan-esperanto-paka%C4%B5on) |
-| [Kontakto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kontakto) |
 | [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco) |
 | [Klavaro](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#klavaro) |
 | [Vortlisto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#vortlisto) |
+| [Kontakto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kontakto) |
 
 <br />
 
