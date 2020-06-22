@@ -84,7 +84,7 @@ Oni devos aldoni la nombron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 
 > android:codes="115"
 
-Tio asignos la literon "s" al tiu klavo. **Ne endas** aldoni `:keyLabel` parametron poste, ĉar se mankas tiu parametro la klavo montros la karakteron specizigitan en `:codes` senprobleme, **sed indas** aldoni tian parametron poste por pli bona kompreno de iu ajn kiu kontrolos la kodon. Vidu [:keyLabel](https://github.com/Porrumentzio/LanguagePack/wiki#keylabel)
+Tio asignos la literon "s" al tiu klavo. **Ne endas** aldoni `:keyLabel` parametron poste, ĉar se mankas tiu parametro la klavo montros la karakteron specizigitan en `:codes` senprobleme, **sed indas** aldoni tian parametron poste por pli bona kompreno de iu ajn kiu kontrolos la kodon. Vidu [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel)
 
 Vi povas serĉi la nombrojn korespondajn al ĉiu karaktero ĉi tie: https://unicode-table.com/en/
 
@@ -112,7 +112,7 @@ Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :keyLabel ###
-Ĉi tiu estas parametro kiu specizigos **kiu karaktero** estos **montrata** en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la karaktero konkretigita en [:codes](https://github.com/Porrumentzio/LanguagePack/wiki#codes) estos montrata.
+Ĉi tiu estas parametro kiu specizigos **kiu karaktero** estos **montrata** en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la karaktero konkretigita en [:codes](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#codes) estos montrata.
 Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:keyLabel="s"
@@ -127,7 +127,7 @@ Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 
 > android:horizontalGap="5%p"
 
-**Notu** ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth).
+**Notu** ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth).
 
 
 ### :isModifier ###
