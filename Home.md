@@ -166,28 +166,28 @@ La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝan�
 
 ## Vortlisto ##
 
-[ Elprenita kaj ĝisdatigita de https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj ]
+### Tekstaro el Vikipedio ###
+[Elprenita kaj ĝisdatigita de [https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj](https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj)]
 
-Jen instrukcioj por eltiri la esperantlingvan vikipedion kaj krei tekstaron de ĝi.
+Jen instrukcioj por eltiri la esperantlingvan Vikipedion kaj krei tekstaron de ĝi.
+Vi bezonos uzi GNU/Linux aŭ alian UNIX-bazitan sistemon (ekz. Mac OS X).
 
-Vi bezonas uzi GNU/Linux aŭ alian UNIX-bazitan sistemon (ekz Mac OS X).
+Unue, **elŝutu** [https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py](https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py) kaj la esperantlingvan Vikipedion:
 
-Unue, elŝutu https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py kaj la esperantlingva vikipedio:
+> wget  https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py
 
-      wget  https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py
-
-      wget http://download.wikimedia.org/eowiki/latest/eowiki-latest-pages-articles.xml.bz2
+> wget http://download.wikimedia.org/eowiki/latest/eowiki-latest-pages-articles.xml.bz2
 
 Poste, faru
 
-      python3 WikiExtractor.py --infn eowiki-latest-pages-articles.xml.bz2 
+> python3 WikiExtractor.py --infn eowiki-latest-pages-articles.xml.bz2 
 
-      cat wiki.txt | grep -e '..................................................' | grep -v "|" | grep -v "''" | grep -v "\[" | grep -v "#" | grep -v "*" | grep -v "@" | grep -v "&quot;" > eowiki-purigita.txt
-      cat eowiki-purigita.txt | sort -fiu | sort -R | nl -s ". " > eowiki.crp.txt
+> cat wiki.txt | grep -e '..................................................' | grep -v "|" | grep -v "''" | grep -v "\[" | grep -v "#" | grep -v "*" | grep -v "@" | grep -v "&quot;" > eowiki-purigita.txt
+> cat eowiki-purigita.txt | sort -fiu | sort -R | nl -s ". " > eowiki.crp.txt
 
-La grep-komandoj elektas frazojn de minimuma longo de 50 signoj kaj forpurigas frazojn kun kursivaj vortoj (ofte alilingvaj) kaj kun diversaj signoj netauxgaj. La sort-komandoj ne estas strikte necesa. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando nl -s ". " kaj aldonas liniajn numerojn. 
+La grep-komandoj elektas frazojn de minimuma longo de 50 signoj kaj forpurigas frazojn kun kursivaj vortoj (ofte alilingvaj) kaj kun diversaj signoj netaŭgaj. La sort-komandoj ne estas strikte necesaj. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando `nl -s ". "` aldonas liniajn numerojn. 
 
 
-## Kontakto
+## Kontakto ##
 Aliĝu al nia Telegrama grupo: https://t.me/ASKEsperanto
 
