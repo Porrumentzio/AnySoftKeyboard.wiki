@@ -166,7 +166,16 @@ La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝan�
 
 ## Vortlisto ##
 
-Unue provu akiri jam ekzistantaj
+Unue provu akiri jam ekzistantajn vortlistojn:
+* AOSPajn (Androidaj) vortarojn
+    * [LineageOS](https://github.com/LineageOS/android_packages_inputmethods_LatinIME/tree/lineage-16.0/dictionaries)
+    * [Google Android](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/master/dictionaries/)
+* Hunspell aŭ Aspell GNU-vortarojn
+* Vorlistoj el aliaj fontoj
+
+Se vi ne trovis iun ajn, provu elpreni tekstaron, ekzemple el Vikipedio en tiu lingvo:
+
+
 
 ### Tekstaro el Vikipedio ###
 [Elprenita kaj ĝisdatigita de [https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj](https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj)]
