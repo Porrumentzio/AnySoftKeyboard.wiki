@@ -166,10 +166,12 @@ La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝan�
 
 ## Vortlisto ##
 
+Unue provu akiri jam ekzistantaj
+
 ### Tekstaro el Vikipedio ###
 [Elprenita kaj ĝisdatigita de [https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj](https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj)]
 
-Jen instrukcioj por eltiri la esperantlingvan Vikipedion kaj krei tekstaron de ĝi.
+Jen instrukcioj por eltiri la esperantlingvan Vikipedion kaj **krei tekstaron** de ĝi.
 Vi bezonos uzi GNU/Linux aŭ alian UNIX-bazitan sistemon (ekz. Mac OS X).
 
 Unue, **elŝutu** [https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py](https://svn.code.sf.net/p/apertium/svn/trunk/apertium-tools/WikiExtractor.py) kaj la esperantlingvan Vikipedion:
@@ -185,7 +187,14 @@ Poste, faru
 > cat wiki.txt | grep -e '..................................................' | grep -v "|" | grep -v "''" | grep -v "\[" | grep -v "#" | grep -v "*" | grep -v "@" | grep -v "&quot;" > eowiki-purigita.txt
 > cat eowiki-purigita.txt | sort -fiu | sort -R | nl -s ". " > eowiki.crp.txt
 
-La grep-komandoj elektas frazojn de minimuma longo de 50 signoj kaj forpurigas frazojn kun kursivaj vortoj (ofte alilingvaj) kaj kun diversaj signoj netaŭgaj. La sort-komandoj ne estas strikte necesaj. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando `nl -s ". "` aldonas liniajn numerojn. 
+La `grep`-komandoj elektas frazojn de **minimuma** longo de **50** signoj kaj **forpurigas** frazojn kun **kursivaj** vortoj (ofte alilingvaj) kaj kun diversaj signoj netaŭgaj. La `sort`-komandoj ne estas strikte necesaj. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando `nl -s ". "` aldonas liniajn numerojn.
+
+<br />
+Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos fendi por povi alŝuti ĝin al GitHub:
+
+> split eowiki.crp.txt eowiki_ -d -b 40M
+
+Poste vi havos kelkajn dosierojn. **Sufiksigu** ilin per `.txt`. Nun vi havos taŭgajn esperantajn tekstojn **el** kie **komandoj**, klarigitajn en la [gvido](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md) menciita en [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco), enaj de AnySoftKeyboard kodejo **kreos** interpreteblan **vortaron**.
 
 
 ## Kontakto ##
