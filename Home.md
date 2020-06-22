@@ -66,7 +66,7 @@ Ni nun klarigos ĉiun detale.
 | [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap) |
 | [:isModifier](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#ismodifier) |
 | [:isRepeatable](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#isrepeatable) |
-| [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth) |
+| [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth) |
 
 
 ### Strukturo ###
