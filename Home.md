@@ -9,6 +9,7 @@ Tra ĉi tiu Vikio ni montros kiel ni organizis nin mem por krei la Esperantan pa
 | [Kontakto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kontakto) |
 | [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco) |
 | [Klavaro](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#klavaro) |
+| [Vortlisto](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#vortlisto) |
 
 <br />
 
@@ -163,7 +164,7 @@ Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 <br />
 
 
-## Vorlisto ##
+## Vortlisto ##
 
 [ Elprenita kaj ĝisdatigita de https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto#Instrukcioj ]
 
