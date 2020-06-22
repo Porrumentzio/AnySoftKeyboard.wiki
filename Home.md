@@ -60,6 +60,8 @@ Ni nun klarigos ĉiun detale.
 | [:codes](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#codes) |
 | [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) |
 | [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel) |
+| [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap) |
+
 
 <br />
 
@@ -114,6 +116,24 @@ Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-si
 Por trovi bezonatajn karakterojn, simple kopiu ilin kaj algluu ĉi tien.
 Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
+
+### :horizontalGap ###
+Ĉi tiu parametro precizigos kiom da senplena spaco estos maldekstre de tiu klavo.
+Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
+
+> android:horizontalGap="5%p"
+
+Notu ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth).
+
+
+### :isModifier ###
+Ĉi tiu estas pli kompleksa parametro. Temas pri bulea (vera/falsa) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke ŝanĝos alian karakteron iamaniere.
+La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi iĝu aktiva.
+
+Ekzemploj de ĉi tiu parametro estas kaj majuskliga klavo, kiu ŝanĝos sekve tajpotan karakteron majusklen, kaj forpreniga klavo, kiu __ŝanĝos__ la antaŭan karakteron al nulspaca.
+Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
+
+> android:isModifier="true"
 
 
 ## Vorlisto ##
