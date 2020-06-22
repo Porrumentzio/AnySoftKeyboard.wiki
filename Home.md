@@ -141,11 +141,11 @@ Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo
 Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo presos ĝian karakteron kiam oni premtenos ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
 
 Ĉi tiu parametro estas bulea kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
-**AVERTO!** Ŝanĝi valoron de klavo al `True` malaktivigos ajnan [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) parametron.
-
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isRepeatable="true"
+
+**AVERTO!** Ŝanĝi valoron de klavo al `True` malaktivigos ajnan [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) parametron.
 
 
 ## Vorlisto ##
