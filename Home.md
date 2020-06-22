@@ -62,6 +62,7 @@ Ni nun klarigos ĉiun detale.
 | [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel) |
 | [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap) |
 | [:isModifier](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#ismodifier) |
+| [:isRepeatable](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#isrepeatable) |
 
 
 <br />
@@ -91,7 +92,7 @@ Vi povas serĉi la nombrojn korespondajn al ĉiu karaktero ĉi tie: https://unic
 
 
 ### :popupCharacters ###
-Ĉi tiuj estas karakteroj montrotaj kiam oni premtemos klavon. Por konkretigi kiujn karakterojn montros en ĉiu klavo per ĉi tiu metodo, simple skribu la karakterojn volatajn. Oni **ne** bezonas skribi la **nombron** de la karaktero, **sed**, simple, la **karakteron mem**.
+Ĉi tiuj estas karakteroj montrotaj kiam oni premtenos klavon. Por konkretigi kiujn karakterojn montros en ĉiu klavo per ĉi tiu metodo, simple skribu la karakterojn volatajn. Oni **ne** bezonas skribi la **nombron** de la karaktero, **sed**, simple, la **karakteron mem**.
 Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:popupCharacters="§ßśŝš
@@ -132,9 +133,19 @@ Notu ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:
 La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi iĝu aktiva.
 
 Ekzemploj de ĉi tiu parametro estas kaj majuskliga klavo, kiu ŝanĝos sekve tajpotan karakteron majusklen, kaj forpreniga klavo, kiu __ŝanĝos__ la antaŭan karakteron al nulspaca.
-Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
+Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isModifier="true"
+
+### :isRepeatable ###
+Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo presos ĝian karakteron kiam oni premtenos ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
+
+Ĉi tiu parametro estas bulea kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
+**AVERTO!** Ŝanĝi valoron de klavo al `True` malaktivigos ajnan [:popupCharacters](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#popupcharacters) parametron.
+
+Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
+
+> android:isRepeatable="true"
 
 
 ## Vorlisto ##
