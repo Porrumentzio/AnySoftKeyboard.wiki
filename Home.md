@@ -112,7 +112,7 @@ Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :keyLabel ###
-Ĉi tiu estas parametro kiu specizigos kiu karaktero estos montrata en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la karaktero konkretigita en [:codes](https://github.com/Porrumentzio/LanguagePack/wiki#codes) estos montrata.
+Ĉi tiu estas parametro kiu specizigos **kiu karaktero** estos **montrata** en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la karaktero konkretigita en [:codes](https://github.com/Porrumentzio/LanguagePack/wiki#codes) estos montrata.
 Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:keyLabel="s"
@@ -122,27 +122,27 @@ Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :horizontalGap ###
-Ĉi tiu parametro precizigos kiom da senplena spaco estos maldekstre de tiu klavo.
+Ĉi tiu parametro precizigos kiom da senplena **spaco** estos maldekstre de tiu klavo.
 Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
 
 > android:horizontalGap="5%p"
 
-Notu ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth).
+**Notu** ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/LanguagePack/wiki#keywidth).
 
 
 ### :isModifier ###
-Ĉi tiu estas pli kompleksa parametro. Temas pri bulea (vera/falsa) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke ŝanĝos alian karakteron iamaniere.
+Ĉi tiu estas pli kompleksa parametro. Temas pri **bulea** (vera/falsa) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke **ŝanĝos alian** karakteron iamaniere.
 La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi iĝu aktiva.
 
-Ekzemploj de ĉi tiu parametro estas kaj majuskliga klavo, kiu ŝanĝos sekve tajpotan karakteron majusklen, kaj forpreniga klavo, kiu __ŝanĝos__ la antaŭan karakteron al nulspaca.
+Ekzemploj de ĉi tiu parametro estas kaj **majuskliga** klavo, kiu ŝanĝos sekve tajpotan karakteron majusklen, kaj **forpreniga** klavo, kiu __ŝanĝos__ la antaŭan karakteron al nulspaca.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isModifier="true"
 
 ### :isRepeatable ###
-Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo presos ĝian karakteron kiam oni premtenos ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
+Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo **presos** ĝian karakteron kiam oni **premtenos** ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
 
-Ĉi tiu parametro estas bulea kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
+Ĉi tiu parametro estas **bulea** kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isRepeatable="true"
@@ -151,14 +151,14 @@ Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo
 
 
 ### :keyWidth ###
-Ĉi tiu parametro estas ĝenerale metita tuj post `<Keyboard ` (vidu [Strukturo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#strukturo)) kaj ĝi difinas la larĝecon de ĉiu klavo de tiu klavaro.
+Ĉi tiu parametro estas ĝenerale metita tuj post `<Keyboard ` (vidu [Strukturo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#strukturo)) kaj ĝi difinas la **larĝecon** de ĉiu klavo de tiu klavaro.
 Oni ankaŭ povas meti ĝin ene de la strukturo `<Key ... >` por difini alian larĝecon precize por tiu klavo.
 
 Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
 
 > :keyWidth="10%p"
 
-Ĉi tiu parametro havas rilaton kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian senplenan spacon.
+La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝanĝi ĝin, krom se vi volas ion tre specifan. Ĉi tiu parametro havas **rilaton** kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian senplenan spacon.
 
 
 <br />
