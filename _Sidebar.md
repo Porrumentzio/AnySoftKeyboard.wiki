@@ -22,3 +22,4 @@
 | [Unue](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#unue) |
 | [Tekstaro el Vikipedio](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#tekstaro-el-vikipedio) |
 | [Kio post ol ni havas tekstaron, vortliston aŭ ion ajn?](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#kio-post-ol-ni-havas-tekstaron-vortliston-a%C5%AD-ion-ajn) |
+| [Aldonaĵo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#aldona%C4%B5o) |
