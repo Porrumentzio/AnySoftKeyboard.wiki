@@ -180,6 +180,8 @@ Notu ke ili kreis strukturon por ke aperu **du linioj**: unu, supre (specifigite
 
 ![e_qwerty_english](https://github.com/Porrumentzio/ASK-Eo/blob/master/e_qwerty_english.jpg)
 
+Per ĉi tiu metodo oni povas verki **pli ĝustajn** kaj **kompleksajn** aranĝojn.
+
 
 
 <br />
