@@ -1,6 +1,6 @@
 Bonvenon al la Vikio de la Esperanta Lingvo-pakaĵo!
 
-Tra ĉi tiu Vikio ni montros kiel ni organizis nin mem por krei la Esperantan pakaĵon.
+Tra ĉi tiu Vikio ni montros kiel ni organizis nin por krei la Esperantan pakaĵon.
 
 
 | Enhavo |
@@ -18,8 +18,8 @@ Sciu ke **jam ekzistis** antaŭa pakaĵo por AnySoftKeyboard, kiu troveblas (alm
 
 Tamen, la kialoj pro kiuj ni decidis renovigi la pakaĵon estas diversaj:
 * **Ne-oficialeco** de la pakaĵo laŭ AnySoftKeyboard: La pakaĵo ne aperas en la [listo de lingvo-pakaĵoj](https://anysoftkeyboard.github.io/languages/) el la [oficiala retpaĝo](https://anysoftkeyboard.github.io/) de la projekto.
-* **Ne-trovebleco** de la **kodo**. La nura alproksimo al tio kion ni trovis estas la [klarigoj pri kiel la kreinto kreis la vortaron el Vikipedio](https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto) (kvankam kun ne ĝisdatigitaj kaj malalireblaj ligiloj kaj dosieroj, ĝi estas de antaŭ presakŭ 10 jaroj, 2011)
-* **Ne-taŭgeco** de la klavaraj aranĝoj pro la jenaj kialoj:
+* **Ne-trovebleco** de la **kodo**. La nura alproksimo al tio kion ni trovis estas la [klarigoj pri kiel la kreinto kreis la vortaron el Vikipedio](https://wiki.apertium.org/wiki/Vikipedia_korpuso_de_Esperanto) (kvankam kun ne ĝisdatigitaj kaj malalireblaj ligiloj kaj dosieroj, ĝi estas de antaŭ preskaŭ 10 jaroj, 2011)
+* **Ne-taŭgeco** de la klavaro-aranĝoj pro la jenaj kialoj:
     * Mankis pli internaciaj klavaro-aranĝoj, tiuj kiel QWERTZ, AZERTY kaj Dvorak
     * Nur estis unu aranĝo, QWERTY-tipan, kiu ankaŭ havis (laŭ ni) mallogikan lokadon de la esperantaj literoj
     * En ĝia aranĝo, en la plej malsupran linion la kreinto enmetis unu pli klavon, kio kreis malkomforton kiam oni uzis la Esperantan klavaron kune kun ali-lingvaj pakaĵoj, ŝanĝante inter ili.
@@ -29,7 +29,7 @@ Tial ni decidis krei novan pakaĵon kiu plibonigos tiujn aferojn kaj profitos la
 <br />
 
 ## Komenco
-Por komenci verki novan lingvan pakaĵon aŭ simple renovigi jam ekzistantan, sekvu [ĉi tiun gvidon](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md), kiu donos ne tre klarigan eksplikadon (kiam ni verkis ĉi tiun Vikion).
+Por komenci verki novan lingvan pakaĵon aŭ simple renovigi jam ekzistantan, sekvu [ĉi tiun gvidon](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md), kiu donos ne tre klarigan eksplikon (kiam ni verkis ĉi tiun Vikion).
 
 <br />
 
@@ -73,20 +73,20 @@ Ni nun klarigos ĉiun detale.
 Ĉi tiuj dosieroj havas konkretan strukturon:
 * Oni uzas `<Keyboard>` por **komenci** klavaron kaj `</Keyboard>` por **fini** ĝin.
 * Oni uzas `<Row>` por **komenci** klavaran linion kaj `</Row>` por **fini** ĝin.
-* Oni uzas `<Key` por ekverki informacion pri klavo kaj finigas la instrukcioj per `/>`
+* Oni uzas `<Key` por ekverki informojn pri klavo kaj finas la instrukciojn per `/>`
 
-Inter tiuj du komencigaj kaj finigaj struktureroj oni metas specizigajn komandetojn, klarigitaj malsupre.
+Inter tiuj du komencaj kaj finaj struktureroj oni metas specifajn komandetojn, klarigitaj malsupre.
 
 
 ### :codes ###
-Ĉi tiuj estas nombroj kiuj havas ĉiu litero subtenata de [Unicode](https://home.unicode.org/). Tamen, ŝajne ili ne uzas Unicode nombrojn, sed HTML-kodoj.
+Ĉi tiuj estas nombroj kiuj havas ĉiun literon subtenatan de [Unicode](https://home.unicode.org/). Tamen, ŝajne ili ne uzas Unicode nombrojn, sed HTML-kodojn.
 Oni devos aldoni la nombron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:codes="115"
 
-Tio asignos la literon "s" al tiu klavo. **Ne endas** aldoni `:keyLabel` parametron poste, ĉar se mankas tiu parametro la klavo montros la karakteron specizigitan en `:codes` senprobleme, **sed indas** aldoni tian parametron poste por pli bona kompreno de iu ajn kiu kontrolos la kodon. Vidu [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel)
+Tio asignos la literon "s" al tiu klavo. **Ne endas** aldoni `:keyLabel` parametron poste, ĉar se mankas tiu parametro la klavo montros la signon specifitan en `:codes` senprobleme, **sed indas** aldoni tian parametron poste por pli bona kompreno de iu ajn kiu kontrolos la kodon. Vidu [:keyLabel](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keylabel)
 
-Vi povas serĉi la nombrojn korespondajn al ĉiu karaktero ĉi tie: https://unicode-table.com/en/
+Vi povas serĉi la nombrojn korespondajn al ĉiu signo ĉi tie: https://unicode-table.com/en/
 
 Ĝi havas duvojan serĉeblon:
 * Tajpu literon kaj ĝi montros la numeron
@@ -94,53 +94,53 @@ Vi povas serĉi la nombrojn korespondajn al ĉiu karaktero ĉi tie: https://unic
 
 
 ### :popupCharacters ###
-Ĉi tiuj estas karakteroj montrotaj kiam oni premtenos klavon. Por konkretigi kiujn karakterojn montros en ĉiu klavo per ĉi tiu metodo, simple skribu la karakterojn volatajn. Oni **ne** bezonas skribi la **nombron** de la karaktero, **sed**, simple, la **karakteron mem**.
-Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
+Ĉi tiuj estas signoj montrotaj kiam oni premtenos klavon. Por konkretigi kiujn signojn montriĝos en ĉiu klavo per ĉi tiu metodo, simple skribu la signojn volatajn. Oni **ne** bezonas skribi la **nombron** de la signo, **sed**, simple, la **signon mem**.
+Oni devos aldoni la signojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:popupCharacters="§ßśŝš
 
-Tio montrigos tiujn karakterojn kiam oni premtemos klavon. Ili elmontriĝos maldekstre-dekstren (→) komence de la loko de la origina klavo, en la sama ordo en kiu vi verkis ilin en la kodo.
+Tio montros tiujn signojn kiam oni premtenos klavon. Ili aperos maldekstre-dekstren (→) komence de la loko de la origina klavo, en la sama ordo en kiu vi verkis ilin en la kodo.
 
-![Emerĝaj literoj dekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-dekstren-ASK-2.jpg)
+![Ŝprucosignoj dekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-dekstren-ASK-2.jpg)
 
-**Tamen**, kiam ili ne havos sufiĉan spacon por elmontriĝi en tia ordo (la unua karaktero verkita en la kodo ĝuste super la origina klavo), la karaktero super la origina klavo estos la plej dekstran: la ordo invesiĝos kaj estos dekstre-maldekstren (←).
+**Tamen**, kiam ili ne havos sufiĉan spacon por aperi en tia ordo (la unua signo verkita en la kodo ĝuste super la origina klavo), la signo super la origina klavo estos la plej dekstra: la ordo inversiĝos kaj estos dekstre-maldekstren (←).
 
-![Emerĝaj literoj maldekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-maldekstren-ASK-2.jpg)
+![Ŝprucosignoj maldekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-maldekstren-ASK-2.jpg)
 
-Por trovi bezonatajn karakterojn, simple kopiu ilin kaj algluu ĉi tien.
+Por trovi bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
 Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :keyLabel ###
-Ĉi tiu estas parametro kiu specizigos **kiu karaktero** estos **montrata** en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la karaktero konkretigita en [:codes](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#codes) estos montrata.
-Oni devos aldoni la karakterojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
+Ĉi tiu estas parametro kiu specifos **kiun signon** estos **montrata** en ĉiu klavo. Se oni preterlasas ĉi tiun komandeton, la signo konkretigita en [:codes](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#codes) estos montrata.
+Oni devos aldoni la signojn ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:keyLabel="s"
 
-Por trovi bezonatajn karakterojn, simple kopiu ilin kaj algluu ĉi tien.
+Por trovi bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
 Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :horizontalGap ###
-Ĉi tiu parametro precizigos kiom da senplena **spaco** estos maldekstre de tiu klavo.
+Ĉi tiu parametro precizigos kiom da malplena **spaco** estos maldekstre de tiu klavo.
 Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
 
 > android:horizontalGap="5%p"
 
-**Notu** ke "5%p" estos mezo de klavo kiam ĝi estos specizigite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth).
+**Notu** ke "5%p" estos mezo de klavo kiam ĝi estos specifite kiel `"10%p"` en [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth).
 
 
 ### :isModifier ###
-Ĉi tiu estas pli kompleksa parametro. Temas pri **bulea** (vera/falsa) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke **ŝanĝos alian** karakteron iamaniere.
-La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi iĝu aktiva.
+Ĉi tiu estas pli kompleksa parametro. Temas pri **bulea** (vera/malvera) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke **ŝanĝos alian** signon iamaniere.
+La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi aktiviĝu.
 
-Ekzemploj de ĉi tiu parametro estas kaj **majuskliga** klavo, kiu ŝanĝos sekve tajpotan karakteron majusklen, kaj **forpreniga** klavo, kiu __ŝanĝos__ la antaŭan karakteron al nulspaca.
+Ekzemploj de ĉi tiu parametro estas kaj **majuskliga** klavo, kiu ŝanĝos sekve tajpotan signon majusklen, kaj **forpreniga** klavo, kiu __ŝanĝos__ la antaŭan signon al nulspaca.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isModifier="true"
 
 ### :isRepeatable ###
-Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu precizigos ĉu tiu klavo **presos** ĝian karakteron kiam oni **premtenos** ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian karakteron kiam oni premas ĝin dum iom da tempo.
+Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu difinos ĉu tiu klavo **presos** ĝian signon kiam oni **premtenos** ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian signon kiam oni premas ĝin dum iom da tempo.
 
 Ĉi tiu parametro estas **bulea** kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
@@ -158,7 +158,7 @@ Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 
 > :keyWidth="10%p"
 
-La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝanĝi ĝin, krom se vi volas ion tre specifan. Ĉi tiu parametro havas **rilaton** kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian senplenan spacon.
+La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝanĝi ĝin, krom se vi volas ion tre specifan. Ĉi tiu parametro havas **rilaton** kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian malplenan spacon.
 
 
 <br />
@@ -168,11 +168,11 @@ La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝan�
 ### Unue ###
 
 Unue provu akiri jam ekzistantajn vortlistojn:
-* AOSPajn (Androidaj) vortarojn
+* AOSPajn (Androidajn) vortarojn
     * [LineageOS](https://github.com/LineageOS/android_packages_inputmethods_LatinIME/tree/lineage-16.0/dictionaries)
     * [Google Android](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/master/dictionaries/)
 * Hunspell aŭ Aspell GNU-vortarojn
-* Vorlistoj el aliaj fontoj
+* Vortlistojn el aliaj fontoj
 
 Se vi ne trovis iun ajn, provu elpreni tekstaron, ekzemple el Vikipedio en tiu lingvo:
 
@@ -200,14 +200,14 @@ Poste, faru
 La `grep`-komandoj elektas frazojn de **minimuma** longo de **50** signoj kaj **forpurigas** frazojn kun **kursivaj** vortoj (ofte alilingvaj) kaj kun diversaj signoj netaŭgaj. La `sort`-komandoj ne estas strikte necesaj. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando `nl -s ". "` aldonas liniajn numerojn.
 
 <br />
-Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos fendi por povi alŝuti ĝin al GitHub:
+Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos dividi por povi alŝuti ĝin al GitHub:
 
 > split eowiki.crp.txt eowiki_ -d -b 40M
 
 Poste vi havos kelkajn dosierojn. **Sufiksigu** ilin per `.txt`.
 
-### Kio post ni havas tekstaron, vortliston aŭ ion ajn? ###
-Nun vi havos taŭgajn esperantajn tekstojn kaj/aŭ vortlistojn **el** kie **komandoj**, klarigitajn en la [gvido](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md) menciita en [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco), enaj de AnySoftKeyboard kodejo **kreos** interpreteblan **vortaron**.
+### Kio post ol ni havas tekstaron, vortliston aŭ ion ajn? ###
+Nun vi havos taŭgajn esperantajn tekstojn kaj/aŭ vortlistojn **el** kie **komandoj**, klarigitajn en la [gvido](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/CONTRIBUTING.md) menciita en [Komenco](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#komenco), ene de AnySoftKeyboard deponejo **kreos** interpreteblan **vortaron**.
 
 Simple **sekvu** la **gvidon**.
 
@@ -218,5 +218,4 @@ Simple **sekvu** la **gvidon**.
 ## Kontakto ##
 * Aliĝu al nia Telegrama grupo: https://t.me/ASKEsperanto
 * Skribu retpoŝte: porrumentzio@riseup.net
-
 
