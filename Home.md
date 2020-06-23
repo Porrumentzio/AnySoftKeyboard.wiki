@@ -67,6 +67,7 @@ Ni nun klarigos ĉiun detale.
 | [:isModifier](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#ismodifier) |
 | [:isRepeatable](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#isrepeatable) |
 | [:keyWidth](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#keywidth) |
+| [Aldonaĵo](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#aldona%C4%B5o) |
 
 
 ### Strukturo ###
