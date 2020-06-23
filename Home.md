@@ -79,7 +79,7 @@ Inter tiuj du komencaj kaj finaj struktureroj oni metas specifajn komandetojn, k
 
 
 ### :codes ###
-Ĉi tiuj estas nombroj kiuj havas ĉiun literon subtenatan de [Unicode](https://home.unicode.org/). Tamen, ŝajne ili ne uzas Unicode nombrojn, sed HTML-kodojn. Se vi aldonas pli ol unu nombro, la aliaj (kiuj ne estas la unua) estos alireblaj per multopla tajpo.
+Ĉi tiuj estas nombroj kiuj havas ĉiun literon subtenatan de [Unicode](https://home.unicode.org/). Tamen, ŝajne ili ne uzas Unicode nombrojn, sed **HTML**-kodojn. Se vi aldonas **pli ol unu** nombro, la aliaj (kiuj ne estas la unua) estos alireblaj per **multopla tajpo**.
 Oni devos aldoni la nombron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:codes="115"
