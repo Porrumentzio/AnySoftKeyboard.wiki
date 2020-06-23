@@ -170,7 +170,7 @@ Ni vidu kazon per la angla pakaĵo:
 
 ![popup_qwerty_e](https://github.com/Porrumentzio/ASK-Eo/blob/master/popup_qwerty_e.png)
 
-Notu ke ili kreis strukturon por ke aperu **du linioj**: unu, supre (specifigite per `android:rowEdgeFlags="top"`) kun kelkaj signoj, kaj la alia, malsupre (specifigite per `android:rowEdgeFlags="bottom"`) kun aliaj signoj.
+Notu ke ili kreis strukturon por ke aperu **du linioj**: unu, supre (specifite per `android:rowEdgeFlags="top"`) kun kelkaj signoj, kaj la alia, malsupre (specifite per `android:rowEdgeFlags="bottom"`) kun aliaj signoj.
 
 2. Poste ili **referencis** tiun apartan dosieron en la dosiero [qwerty.xml](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/languages/english/pack/src/main/res/xml/qwerty.xml):
 
