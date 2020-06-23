@@ -160,6 +160,26 @@ Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 
 La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝanĝi ĝin, krom se vi volas ion tre specifan. Ĉi tiu parametro havas **rilaton** kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian malplenan spacon.
 
+### Aldonaĵo ###
+Kaze de ke en via pakaĵo vi havas konkretajn **signojn**, kiuj estas **ripetitaj** (ekz. kiam vi volas aldoni certajn ŝprucosignojn, ĉiam samajn, al malsamaj aranĝoj), vi povas krei **apartan** .xml dosieron kiu havos ĝuste tiujn signojn kaj poste **referenci** ilin en la taŭgaj klavoj de taŭgaj aranĝoj.
+
+Ni vidu kazon per la angla pakaĵo:
+
+1. Ili kreis **apartan** .xml dosieron kun la ŝprucosignoj por la litero "e": [popup_qwerty_e.xml](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/languages/english/pack/src/main/res/xml/popup_qwerty_e.xml)
+
+![popup_qwerty_e](https://github.com/Porrumentzio/ASK-Eo/blob/master/popup_qwerty_e.png)
+
+Notu ke ili kreis strukturon por ke aperu **du linioj**: unu, supre (specifigite per `android:rowEdgeFlags="top"`) kun kelkaj signoj, kaj la alia, malsupre (specifigite per `android:rowEdgeFlags="bottom"`) kun aliaj signoj.
+
+2. Poste ili **referencis** tiun apartan dosieron en la dosiero [qwerty.xml](https://github.com/AnySoftKeyboard/AnySoftKeyboard/blob/master/addons/languages/english/pack/src/main/res/xml/qwerty.xml):
+
+>   <Key android:codes="101" android:popupKeyboard="@xml/popup_qwerty_e"/\>
+
+3. Jen la rezulto:
+
+![e_qwerty_english](https://github.com/Porrumentzio/ASK-Eo/blob/master/e_qwerty_english.jpg)
+
+
 
 <br />
 
