@@ -121,6 +121,8 @@ Oni devos aldoni la signojn ĝuste post la egalsigno (=) kaj inter citilo-signoj
 Por aldoni bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
 Vi povas serĉi ilin en https://unicode-table.com/en/
 
+Ekzemplo de uzo de ĉi tiu parametro estas kiam oni volas skribi minusklajn signojn, sed ke la aranĝo montru majusklajn signojn.
+
 
 ### :horizontalGap ###
 Ĉi tiu parametro precizigos kiom da malplena **spaco** estos maldekstre de tiu klavo.
