@@ -108,8 +108,8 @@ Tio montros tiujn signojn kiam oni premtenos klavon. Ili aperos maldekstre-dekst
 
 ![Ŝprucosignoj maldekstren](https://github.com/Porrumentzio/ASK-Eo/blob/master/emergxaj-literoj-maldekstren-ASK-2.jpg)
 
-Por trovi bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
-Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
+Por aldoni bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
+Vi povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :keyLabel ###
@@ -118,8 +118,8 @@ Oni devos aldoni la signojn ĝuste post la egalsigno (=) kaj inter citilo-signoj
 
 > android:keyLabel="s"
 
-Por trovi bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
-Vi ankaŭ povas serĉi ilin en https://unicode-table.com/en/
+Por aldoni bezonatajn signojn, simple kopiu ilin kaj algluu ĉi tien.
+Vi povas serĉi ilin en https://unicode-table.com/en/
 
 
 ### :horizontalGap ###
