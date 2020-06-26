@@ -137,13 +137,13 @@ Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj
 Ĉi tiu estas pli kompleksa parametro. Temas pri **bulea** (vera/malvera) parametro kiu konkretigos ĉu tiu klavo estos modifiga, kio signifas ke ĝi ne montriĝos per si mem, sed ke **ŝanĝos alian** signon iamaniere.
 La defaŭlta valoro de ĉi tiu klavo estas `False`, do principe ĝi ne estos aktiva kaj oni devos ŝanĝi ĝian valoron al `True` por ke ĝi aktiviĝu.
 
-Ekzemploj de ĉi tiu parametro estas kaj **majuskliga** klavo, kiu ŝanĝos sekve tajpotan signon majusklen, kaj **forpreniga** klavo, kiu __ŝanĝos__ la antaŭan signon al nulspaca.
+Ekzemploj de ĉi tiu parametro estas kaj **majuskliga** klavo, kiu ŝanĝos sekve tajpotan signon majusklen, kaj **retropaŝa** klavo, kiu __ŝanĝos__ la antaŭan signon al nulspaca.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
 
 > android:isModifier="true"
 
 ### :isRepeatable ###
-Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu difinos ĉu tiu klavo **presos** ĝian signon kiam oni **premtenos** ĝin. Ekzemplo de ĉi tio estas forpreniga klavo, kiu plu _presas_ (forprenas aliajn) ĝian signon kiam oni premas ĝin dum iom da tempo.
+Ĉi tiu estas ankaŭ pli kompleksa parametro, kiu difinos ĉu tiu klavo **ripetos** ĝian signon kiam oni **premtenos** ĝin. Ekzemplo de ĉi tio estas retropaŝa klavo, kiu plu _presas_ (forprenas aliajn) ĝian signon kiam oni premas ĝin dum iom da tempo.
 
 Ĉi tiu parametro estas **bulea** kaj defaŭlte estas `False`, do oni devos ŝanĝi ĝin por ke ĝi aktiviĝu.
 Oni devos aldoni la bulean valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). Jen ekzemplo:
