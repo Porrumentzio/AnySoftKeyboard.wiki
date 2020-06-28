@@ -159,7 +159,7 @@ Oni ankaŭ povas meti ĝin ene de la strukturo `<Key ... >` por difini alian lar
 
 Oni devos aldoni la valoron ĝuste post la egalsigno (=) kaj inter citilo-signoj ("). La valoro devas havi ĉi tiun strukturon: `"Nombro%p"` Jen ekzemplo:
 
-> :keyWidth="10%p"
+> android:keyWidth="10%p"
 
 La **ĝenerala** larĝeco de la klavoj estas `"10%p"` kaj ni ne rekomendas ŝanĝi ĝin, krom se vi volas ion tre specifan. Ĉi tiu parametro havas **rilaton** kun [:horizontalGap](https://github.com/Porrumentzio/AnySoftKeyboard/wiki#horizontalgap), pro tio ke oni povas aldoni specifan proporcian malplenan spacon.
 
