@@ -225,9 +225,9 @@ Poste, faru
 La `grep`-komandoj elektas frazojn de **minimuma** longo de **50** signoj kaj **forpurigas** frazojn kun **kursivaj** vortoj (ofte alilingvaj) kaj kun diversaj signoj netaŭgaj. La `sort`-komandoj ne estas strikte necesaj. Ili ordigas kaj trovas nur unikajn liniojn, kaj poste ordigas hazarde (miksas la tekston). La komando `nl -s ". "` aldonas liniajn numerojn.
 
 <br />
-Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos dividi por povi alŝuti ĝin al GitHub:
+Per ĉi tio vi akiros dosieron de pli malpli 280 MB, kiun vi devos dividi por ke ĝi estu taŭga por ASK (maksimume 30 MB):
 
-> split eowiki.crp.txt eowiki_ -d -b 40M
+> split eowiki.crp.txt eowiki_ -d -b 25M
 
 Poste vi havos kelkajn dosierojn. **Sufiksigu** ilin per `.txt`.
 
